@@ -1,0 +1,13 @@
+spring:
+  r2dbc:
+    url: r2dbc:mysql://localhost:3306/techstore
+    username: root
+    password: Kevin2023
+
+  sql:
+    init:
+      mode: always
+      platform: mysql
+
+server:
+  port: 8081
